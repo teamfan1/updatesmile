@@ -1,0 +1,9 @@
+[
+  {"id":1,"title":"Office Elephant","content":"An elephant strolled into our office...","image":"img/1.jpg","category":"Office"},
+  {"id":2,"title":"Bangkok Traffic","content":"Stuck for two hours, met a tuk-tuk driver...","image":"img/2.jpg","category":"Daily Life"},
+  {"id":3,"title":"Monkey Bus Stop","content":"Monkeys waiting at the Chiang Mai bus stop...","image":"img/3.jpg","category":"Nature"},
+  {"id":4,"title":"Mango Madness","content":"When the mango hit just right...","image":"img/4.jpg","category":"Food"},
+  {"id":5,"title":"Night Tuk-tuk Tales","content":"Tales from the back of a tuk-tuk at midnight...","image":"img/5.jpg","category":"Travel"},
+  {"id":6,"title":"Temple Traffic","content":"When monks outrun rush hour crowd...","image":"img/6.jpg","category":"Religion"},
+  {"id":7,"title":"Coconut Catastrophe","content":"When the coconut falls... big surprise.","image":"img/7.jpg","category":"Nature"}
+]
